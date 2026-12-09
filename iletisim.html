@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>İletişim - Kars Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-cubuk-icerik">
+      <a href="index.html" class="marka-logo">
+        <span class="logo-ana">Kars Cafe</span>
+        <span class="logo-alt">Alanya Sahil</span>
+      </a>
+
+      <div class="ust-kontroller">
+        <button type="button" class="buton-menu-ac" id="menu-ac-buton" aria-expanded="false" aria-controls="ana-gezinme">
+          &#9776; Sayfalar
+        </button>
+
+        <nav class="ana-gezinme" id="ana-gezinme" aria-label="Ana Gezinme">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="menu.html">Menü (<span id="sepet-sayac">0</span>)</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="iletisim.html" class="aktif">İletişim</a>
+        </nav>
+
+        <button type="button" class="buton-tema" id="tema-buton">Koyu tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="kapsayici sayfa-ana">
+    <header class="sayfa-ust-baslik">
+      <span class="bolum-etiket">Bize Ulaşın</span>
+      <h1>İletişim ve Masa Ayırtma</h1>
+      <p>Deniz kenarındaki masanızı önceden ayırtabilir veya etkinlik ve grup organizasyonları için bizimle iletişime geçebilirsiniz.</p>
+    </header>
+
+    <div class="iletisim-duzeni">
+      <section class="iletisim-bilgi-karti" aria-label="Kafe İletişim Bilgileri">
+        <h2>İletişim Bilgilerimiz</h2>
+        <p class="iletisim-giris">Kleopatra Plajı yürüyüş yolu üzerinde, denize sıfır konumumuzla haftanın her günü hizmetinizdeyiz.</p>
+
+        <ul class="iletisim-detay-listesi">
+          <li>
+            <strong>Adres:</strong>
+            <span>Saray Mah. Atatürk Blv. Kleopatra Sahil Şeridi No: 42, 07400 Alanya / Antalya</span>
+          </li>
+          <li>
+            <strong>Telefon:</strong>
+            <a href="tel:+902425133607" class="metin-baglanti">+90 (242) 513 36 07</a>
+          </li>
+          <li>
+            <strong>E-posta:</strong>
+            <a href="mailto:merhaba@karscafealanya.com" class="metin-baglanti">merhaba@karscafealanya.com</a>
+          </li>
+          <li>
+            <strong>Çalışma Saatleri:</strong>
+            <span>Pazartesi &ndash; Pazar: 08:00 &ndash; 23:00</span>
+          </li>
+        </ul>
+
+        <div class="ulasim-notu">
+          <h3>Ulaşım ve Konum Rehberi</h3>
+          <p>Damlataş Mağarası'na 4 dakikalık yürüyüş mesafesindeyiz. Sahil şeridi boyunca ücretsiz belediye otopark cepleri ve bisiklet park alanları mevcuttur.</p>
+          <p class="konum-koordinat">Konum: Kleopatra Plajı 3 No'lu Giriş Karşısı (36.5446° K, 31.9881° D)</p>
+        </div>
+      </section>
+
+      <section class="rezervasyon-bolumu" aria-label="Masa Ayırtma Formu">
+        <h2>Masa Ayırtma Formu</h2>
+
+        <div class="hata-kutusu gizli" id="form-hata-kutusu" role="alert">
+          <p class="hata-baslik">Lütfen aşağıdaki alanları kontrol ediniz:</p>
+          <ul class="hata-listesi" id="form-hata-listesi"></ul>
+        </div>
+
+        <form class="rezervasyon-formu" id="rezervasyon-formu">
+          <div class="form-grup">
+            <label for="ad-soyad">Ad Soyad *</label>
+            <input type="text" id="ad-soyad" name="adSoyad" placeholder="Örn: Ayşe Yılmaz" required>
+          </div>
+
+          <div class="form-satir-ikili">
+            <div class="form-grup">
+              <label for="eposta">E-posta Adresi *</label>
+              <input type="email" id="eposta" name="eposta" placeholder="ornek@eposta.com" required>
+            </div>
+
+            <div class="form-grup">
+              <label for="tarih">Rezervasyon Tarihi *</label>
+              <input type="date" id="tarih" name="tarih" required>
+            </div>
+          </div>
+
+          <div class="form-grup">
+            <label for="kisi-sayisi">Kişi Sayısı (1 &ndash; 12) *</label>
+            <input type="number" id="kisi-sayisi" name="kisiSayisi" min="1" max="12" placeholder="Örn: 4" required>
+          </div>
+
+          <div class="form-grup">
+            <label for="not-alani">Özel Notunuz (İsteğe Bağlı)</label>
+            <textarea id="not-alani" name="not" rows="4" placeholder="Cam kenarı masa tercihi, mama sandalyesi veya alerjen bilgisi..."></textarea>
+            <p class="karakter-sayaci" id="karakter-sayaci">0 / 200</p>
+          </div>
+
+          <div class="form-onay-grup">
+            <input type="checkbox" id="kvkk-onay" name="onay" required>
+            <label for="kvkk-onay">Kişisel verilerimin rezervasyon için kullanılmasını kabul ediyorum.</label>
+          </div>
+
+          <button type="submit" class="buton buton-ana tam-genislik">Masa Talebi Gönder</button>
+        </form>
+
+        <p class="onay-mesaji gizli" id="form-onay-mesaji" role="status"></p>
+
+        <section class="son-talepler-bolumu" aria-label="Son Rezervasyon Taleplerim">
+          <h3>Son taleplerim</h3>
+          <div class="talepler-listesi" id="son-talepler-listesi">
+            <p class="bos-talep-mesaji">Henüz oluşturulmuş bir masa talebiniz bulunmuyor.</p>
+          </div>
+        </section>
+      </section>
+    </div>
+  </main>
+
+  <button type="button" class="yukari-cik-buton gizli" id="yukari-cik-buton" aria-label="Sayfa başına dön">&#8593;</button>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-icerik">
+      <div class="alt-bilgi-kolon">
+        <p class="alt-marka">Kars Cafe</p>
+        <p>Saray Mah. Atatürk Blv. Kleopatra Sahil Şeridi No: 42, Alanya / Antalya</p>
+        <p>Çalışma Saatleri: Her gün 08:00 &ndash; 23:00</p>
+      </div>
+      <div class="alt-bilgi-kimlik">
+        <p class="kimlik-satiri">BPR103 Ödev 1 | Serhat Mazak | 260053019</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/iletisim.js"></script>
+</body>
+</html>

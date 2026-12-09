@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ana Sayfa - Kars Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-cubuk-icerik">
+      <a href="index.html" class="marka-logo">
+        <span class="logo-ana">Kars Cafe</span>
+        <span class="logo-alt">Alanya Sahil</span>
+      </a>
+
+      <div class="ust-kontroller">
+        <button type="button" class="buton-menu-ac" id="menu-ac-buton" aria-expanded="false" aria-controls="ana-gezinme">
+          &#9776; Sayfalar
+        </button>
+
+        <nav class="ana-gezinme" id="ana-gezinme" aria-label="Ana Gezinme">
+          <a href="index.html" class="aktif">Ana Sayfa</a>
+          <a href="menu.html">Menü (<span id="sepet-sayac">0</span>)</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="iletisim.html">İletişim</a>
+        </nav>
+
+        <button type="button" class="buton-tema" id="tema-buton">Koyu tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="karsilama-alani">
+      <div class="karsilama-kutu">
+        <span class="durum-rozeti" id="acik-kapali-rozet">Saat kontrol ediliyor...</span>
+        <p class="ust-etiket">Kleopatra Sahil Şeridi &bull; Alanya</p>
+        <h1>Kars Cafe</h1>
+        <p class="slogan">Anadolu'nun kadim misafirperverliğini ve Kars yaylalarının doğal lezzetlerini Akdeniz'in masmavi kıyısıyla buluşturan nitelikli sahil kafesi.</p>
+        <div class="karsilama-butonlar">
+          <a href="menu.html" class="buton buton-ana">Menüyü incele</a>
+          <a href="iletisim.html" class="buton buton-ikincil">Masa ayırt</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici">
+      <header class="bolum-baslik-grubu">
+        <span class="bolum-etiket">Ayrıcalıklarımız</span>
+        <h2>Neden Kars Cafe?</h2>
+        <p class="bolum-aciklama">Her sabah dalga sesleri eşliğinde taze çekilmiş kahve kokusunu, özenle seçilmiş yerel malzemeler ve samimi bir sahil atmosferiyle birleştiriyoruz.</p>
+      </header>
+
+      <div class="neden-biz-liste">
+        <article class="bilgi-karti">
+          <span class="kart-simge" aria-hidden="true">&#9749;</span>
+          <h3>Mikro Kavrum Nitelikli Kahve</h3>
+          <p>Etiyopya, Kolombiya ve Brezilya çiftliklerinden özenle seçilen yeşil çekirdekleri haftalık küçük partiler halinde kavuruyor, sipariş anında öğütüp demliyoruz.</p>
+        </article>
+
+        <article class="bilgi-karti">
+          <span class="kart-simge" aria-hidden="true">&#127754;</span>
+          <h3>Kesintisiz Akdeniz Panoraması</h3>
+          <p>Alanya Kalesi ve Kleopatra Plajı manzarasına hakim açık terasımızda, gün doğumunun ilk ışıklarından gece esintisine kadar huzurlu bir çalışma ve dinlenme alanı sunuyoruz.</p>
+        </article>
+
+        <article class="bilgi-karti">
+          <span class="kart-simge" aria-hidden="true">&#127856;</span>
+          <h3>Kars Yaylalarından Sofraya</h3>
+          <p>Boğatepe'nin organik çiçek balı, yıllandırılmış Kars eski kaşarı ve günlük pişen ekşi mayalı hamur işlerimizle klasik sahil kafesi anlayışına özgün bir imza atıyoruz.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="bolum bolum-vurgulu">
+      <div class="kapsayici">
+        <header class="bolum-baslik-grubu">
+          <span class="bolum-etiket">Şefin &amp; Baristanın Seçimi</span>
+          <h2>Günün Önerisi</h2>
+          <p class="bolum-aciklama">Menümüzdeki özel lezzetler arasından sizin için anlık bir eşleşme seçtik. Beğenirseniz doğrudan sepetinize ekleyebilir veya farklı bir öneri isteyebilirsiniz.</p>
+        </header>
+
+        <article class="oneri-karti" id="gunun-onerisi-kart">
+          <div class="oneri-gorsel-cerceve">
+            <img src="img/menu/turk-kahvesi.jpg" alt="Günün önerisi ürün görseli" id="oneri-gorsel">
+          </div>
+          <div class="oneri-icerik">
+            <span class="oneri-rozet">Bugünün Özel Önerisi</span>
+            <h3 id="oneri-ad">Menü Yükleniyor...</h3>
+            <p class="oneri-aciklama" id="oneri-aciklama">Seçkin lezzetlerimiz hazırlanıyor.</p>
+            <p class="oneri-fiyat" id="oneri-fiyat">0 TL</p>
+            <div class="oneri-aksiyonlar">
+              <button type="button" class="buton buton-ana" id="oneri-sepete-ekle-buton">Sepete ekle</button>
+              <button type="button" class="buton buton-ikincil" id="baska-oner-buton">Başka öner</button>
+              <a href="menu.html" class="buton buton-cerceve">Tüm menüye git</a>
+            </div>
+            <p class="oneri-bildirim" id="oneri-bildirim" role="status"></p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="bolum kapsayici">
+      <header class="bolum-baslik-grubu">
+        <span class="bolum-etiket">Sezon Seçkisi</span>
+        <h2>Öne Çıkan Yeni Lezzetler</h2>
+        <p class="bolum-aciklama">Mutfağımıza ve barımıza bu sezon eklenen, misafirlerimizin kısa sürede favorisi haline gelen yeni tariflerimiz.</p>
+      </header>
+
+      <div class="one-cikan-liste" id="one-cikanlar-alani"></div>
+    </section>
+  </main>
+
+  <button type="button" class="yukari-cik-buton gizli" id="yukari-cik-buton" aria-label="Sayfa başına dön">&#8593;</button>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-icerik">
+      <div class="alt-bilgi-kolon">
+        <p class="alt-marka">Kars Cafe</p>
+        <p>Saray Mah. Atatürk Blv. Kleopatra Sahil Şeridi No: 42, Alanya / Antalya</p>
+        <p>Çalışma Saatleri: Her gün 08:00 &ndash; 23:00</p>
+      </div>
+      <div class="alt-bilgi-kimlik">
+        <p class="kimlik-satiri">BPR103 Ödev 1 | Serhat Mazak | 260053019</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/anasayfa.js"></script>
+</body>
+</html>

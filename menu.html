@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Menü - Kars Cafe</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="ust-cubuk">
+    <div class="kapsayici ust-cubuk-icerik">
+      <a href="index.html" class="marka-logo">
+        <span class="logo-ana">Kars Cafe</span>
+        <span class="logo-alt">Alanya Sahil</span>
+      </a>
+
+      <div class="ust-kontroller">
+        <button type="button" class="buton-menu-ac" id="menu-ac-buton" aria-expanded="false" aria-controls="ana-gezinme">
+          &#9776; Sayfalar
+        </button>
+
+        <nav class="ana-gezinme" id="ana-gezinme" aria-label="Ana Gezinme">
+          <a href="index.html">Ana Sayfa</a>
+          <a href="menu.html" class="aktif">Menü (<span id="sepet-sayac">0</span>)</a>
+          <a href="hakkimizda.html">Hakkımızda</a>
+          <a href="iletisim.html">İletişim</a>
+        </nav>
+
+        <button type="button" class="buton-tema" id="tema-buton">Koyu tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="kapsayici sayfa-ana">
+    <header class="sayfa-ust-baslik">
+      <span class="bolum-etiket">Lezzet Seçkimiz</span>
+      <h1>Menü ve Sipariş Listesi</h1>
+      <p>Kategorilere göre filtreleyebilir, beslenme tercihinize ve fiyata göre sıralayabilir, masanız için ön sipariş sepetinizi hazırlayabilirsiniz.</p>
+    </header>
+
+    <section class="filtre-paneli" aria-label="Menü Filtreleme ve Arama">
+      <div class="kategori-grubu" id="kategori-butonlari">
+        <button type="button" class="filtre-buton secili" data-kategori="tumu">Tümü</button>
+        <button type="button" class="filtre-buton" data-kategori="kahve">Kahve</button>
+        <button type="button" class="filtre-buton" data-kategori="soguk-icecek">Soğuk İçecek</button>
+        <button type="button" class="filtre-buton" data-kategori="tatli">Tatlı</button>
+        <button type="button" class="filtre-buton" data-kategori="atistirmalik">Atıştırmalık</button>
+      </div>
+
+      <div class="filtre-alt-satir">
+        <button type="button" class="filtre-buton vejetaryen-buton" id="vejetaryen-buton">Yalnızca vejetaryen</button>
+
+        <div class="arama-alani">
+          <label for="menu-arama">Menüde ara:</label>
+          <input type="search" id="menu-arama" placeholder="Ürün adı veya içerik yazın (ör. çikolata, kaşar)...">
+        </div>
+
+        <div class="siralama-alani">
+          <label for="menu-siralama">Sırala:</label>
+          <select id="menu-siralama">
+            <option value="varsayilan">Önerilen Sıra</option>
+            <option value="fiyat-artan">Fiyat: Düşükten Yükseğe</option>
+            <option value="fiyat-azalan">Fiyat: Yüksekten Düşüğe</option>
+            <option value="ad-artan">İsim: A &ndash; Z</option>
+          </select>
+        </div>
+      </div>
+
+      <p class="menu-ozet-satiri" id="menu-ozet">Ürünler yükleniyor...</p>
+    </section>
+
+    <div class="menu-sepet-duzeni">
+      <section class="urunler-bolumu" aria-label="Menü Ürünleri">
+        <div class="urun-izgarasi" id="urun-listesi"></div>
+      </section>
+
+      <aside class="sepet-paneli" aria-label="Sipariş Sepeti">
+        <div class="sepet-baslik-satiri">
+          <h2>Sipariş Sepetim</h2>
+          <span class="sepet-alt-bilgi">Masa Ön Sipariş</span>
+        </div>
+
+        <div class="sepet-icerik" id="sepet-listesi">
+          <p class="sepet-bos-mesaj">Sepetiniz boş.</p>
+        </div>
+
+        <p class="sepet-uyari" id="sepet-uyari" role="alert"></p>
+
+        <div class="sepet-alt-ozet">
+          <div class="sepet-ozet-satir">
+            <span>Toplam Ürün Adedi:</span>
+            <strong id="sepet-toplam-adet">0</strong>
+          </div>
+          <div class="sepet-ozet-satir sepet-genel-toplam">
+            <span>Toplam Tutar:</span>
+            <strong id="sepet-toplam-tutar">0 TL</strong>
+          </div>
+          <a href="iletisim.html?onSiparis=1" class="buton buton-ana tam-genislik gizli" id="siparisle-rezervasyon-link">Siparişle Masa Ayırt</a>
+          <button type="button" class="buton buton-tehlike tam-genislik" id="sepeti-bosalt-buton">Sepeti boşalt</button>
+        </div>
+      </aside>
+    </div>
+  </main>
+
+  <button type="button" class="yukari-cik-buton gizli" id="yukari-cik-buton" aria-label="Sayfa başına dön">&#8593;</button>
+
+  <footer class="alt-bilgi">
+    <div class="kapsayici alt-bilgi-icerik">
+      <div class="alt-bilgi-kolon">
+        <p class="alt-marka">Kars Cafe</p>
+        <p>Saray Mah. Atatürk Blv. Kleopatra Sahil Şeridi No: 42, Alanya / Antalya</p>
+        <p>Çalışma Saatleri: Her gün 08:00 &ndash; 23:00</p>
+      </div>
+      <div class="alt-bilgi-kimlik">
+        <p class="kimlik-satiri">BPR103 Ödev 1 | Serhat Mazak | 260053019</p>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="js/menu.js"></script>
+</body>
+</html>

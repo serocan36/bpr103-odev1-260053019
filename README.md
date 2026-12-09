@@ -32,8 +32,8 @@ Yayın Adresi: https://serocan36.github.io/bpr103-odev1-260053019/
 - * İstemci Taraflı Masa Rezervasyon Formu:** Kapsamlı JavaScript doğrulama kuralları, canlı karakter sayacı, XSS korumalı (`textContent`) son talepler listesi ve talep iptali.
 
 # Kullanılan teknolojiler
-- HTML5 (Anlamsal etiketler, W3C standartlarına uyumlu yapı)
-- CSS3 (CSS Değişkenleri, Flexbox, CSS Grid, Mobile-First Medya Sorguları)
+- HTML (Anlamsal etiketler, W3C standartlarına uyumlu yapı)
+- CSS (CSS Değişkenleri, Flexbox, CSS Grid, Mobile First Medya Sorguları)
 - JavaScript ES6+ Modülleri (`import` / `export`, DOM manipülasyonu, `localStorage`, dizi metotları)
 - Git & GitHub Pages
 
